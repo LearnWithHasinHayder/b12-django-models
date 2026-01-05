@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact List</title>
+</head>
+<body>
+    <h1>All Contacts</h1>
+    {% for contact in contacts %}
+        <p>
+            <strong>{{contact.name}}</strong><br/>
+            Email: {{contact.email}}<br/>
+            Message: {{contact.message}}<br/>
+            Created At: {{contact.created_at}}
+        </p>
+    {% empty %}
+        <p>No Contacts</p>
+    {% endfor %}
+</body>
+</html>
